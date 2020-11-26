@@ -6,5 +6,5 @@ Bienvenue sur le wiki de **Maze**, un jeu d'énigme réalisé dans le cadre du c
 
 
 #### Table des matières : 
-* [Cahier des charges]()
-* [Maquettes]()
+* [Cahier des charges](https://github.com/jinthra/Maze/wiki/Cahier-des-charges)
+* [Maquettes](https://github.com/jinthra/Maze/wiki/Maquettes)
